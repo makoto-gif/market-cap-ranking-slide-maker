@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-25T01:03:06.582Z",
-  "usdJpy": 161.9,
+  "updatedAt": "2026-12-26T00:52:43.206Z",
+  "usdJpy": 161.8,
   "values": {
     "japan": {
-      "toyota": 320.8,
-      "mufg": 213.7,
-      "softbankg": 182.4,
-      "kioxia": 92.7,
+      "toyota": 318.6,
+      "mufg": 213.8,
+      "softbankg": 179.4,
+      "kioxia": 93.5,
       "tokyoelectron": 83,
-      "sony": 138.4,
-      "ntt": 84.5,
-      "keyence": 81.1,
-      "fastretailing": 91.2,
-      "nintendo": 83.8,
-      "hitachi": 134.5,
-      "recruit": 72,
+      "sony": 137.3,
+      "ntt": 84.4,
+      "keyence": 80.1,
+      "fastretailing": 91.3,
+      "nintendo": 83.4,
+      "hitachi": 134,
+      "recruit": 71.7,
       "smfg": 88.7,
-      "shinetsu": 53,
-      "mitsubishicorp": 77.5
+      "shinetsu": 53.1,
+      "mitsubishicorp": 77.7
     },
     "world": {
       "nvidia": 3136.2,

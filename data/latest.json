@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-30T01:45:54.189Z",
-  "usdJpy": 162.7,
+  "updatedAt": "2026-12-31T01:29:25.265Z",
+  "usdJpy": 162.3,
   "values": {
     "japan": {
-      "toyota": 324.5,
-      "mufg": 217,
+      "toyota": 325.5,
+      "mufg": 217.3,
       "softbankg": 176.7,
-      "kioxia": 91.4,
-      "tokyoelectron": 83.3,
-      "sony": 138.9,
-      "ntt": 85.9,
+      "kioxia": 95.7,
+      "tokyoelectron": 83.9,
+      "sony": 137.6,
+      "ntt": 86.4,
       "keyence": 80.3,
-      "fastretailing": 90.9,
-      "nintendo": 85.6,
-      "hitachi": 136.5,
-      "recruit": 72.6,
+      "fastretailing": 91.1,
+      "nintendo": 85.4,
+      "hitachi": 136.1,
+      "recruit": 72.7,
       "smfg": 90.1,
-      "shinetsu": 54.1,
-      "mitsubishicorp": 80.7
+      "shinetsu": 54,
+      "mitsubishicorp": 81.1
     },
     "world": {
-      "nvidia": 3098.1,
-      "apple": 4609.3,
-      "microsoft": 3322.7,
-      "alphabet": 3759.4,
-      "amazon": 3365.1,
-      "meta": 1493.6,
-      "aramco": 1514.9,
-      "broadcom": 2119.1,
-      "tsmc": 1584.6,
-      "tesla": 1375.3,
-      "berkshire": 1317.2,
-      "elililly": 1050.4
+      "nvidia": 3022.1,
+      "apple": 4563.4,
+      "microsoft": 3325,
+      "alphabet": 3713.3,
+      "amazon": 3338.7,
+      "meta": 1458.7,
+      "aramco": 1516.6,
+      "broadcom": 2096.3,
+      "tsmc": 1579,
+      "tesla": 1387.2,
+      "berkshire": 1318.2,
+      "elililly": 1041.7
     }
   }
 }
